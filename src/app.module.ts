@@ -33,6 +33,7 @@ import { PaymentsModule } from './payments/payments.module';
 import { FlagsModule } from './flags/flags.module';
 import { configuration } from './config/configuration';
 import { MetricsModule } from './metrics/metrics.module';
+import { SchedulerModule } from './scheduler/scheduler.module';
 
 @Module({
   imports: [
@@ -67,6 +68,7 @@ import { MetricsModule } from './metrics/metrics.module';
     LoggingModule,
     TtlCacheModule,
     JobsModule,
+    SchedulerModule,
     AdminModule,
     AdminBulkModule,
     EventLedgerModule,
